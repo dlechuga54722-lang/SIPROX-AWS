@@ -1,0 +1,11 @@
+{
+  "name": "siprox",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --experimental-test-coverage --test-coverage-include=src/**/*.js --test-coverage-include=public/js/reglas.js --test-coverage-lines=70 --test-coverage-branches=70 --test-coverage-functions=70 test/*.test.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "bcryptjs": "^2.4.3", "better-sqlite3": "^11.10.0", "express": "^4.21.2" }
+}
